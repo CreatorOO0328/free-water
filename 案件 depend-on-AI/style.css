@@ -1,0 +1,55 @@
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  max-width:1200px;
+  margin:0 auto;
+
+  padding:100px 20px;
+  gap:50px;
+}
+
+.hero__content{
+  flex:1;
+}
+
+.hero__content h1{
+  font-size:48px;
+  line-height:1.4;
+  margin-bottom:20px;
+}
+
+.hero__text{
+  font-size:18px;
+  line-height:1.8;
+  color:#555;
+
+  margin-bottom:30px;
+}
+
+.hero__btn{
+  display:inline-block;
+	/*これ無くてもいけそうな感じがしてやってみた
+	らできた。なぜこれが必要なのだろう*/
+
+  background:#2563eb;
+  color:white;
+
+  text-decoration:none;
+	/*下線部を削除*/
+
+  padding:15px 30px;
+
+  border-radius:8px;
+}
+
+.hero__image{
+  flex:1;
+  text-align:center;
+}
+
+.hero__image img{
+  max-width:100%;
+  width:400px;
+}
